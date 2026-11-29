@@ -1,0 +1,16 @@
+<html>
+<body>
+<!--StartFragment--><h1><span>Testing and Evaluation – BGP Hijack &amp; Route-Change Monitor</span></h1><h2><span>1. Introduction</span></h2><p><span>Testing and evaluation are important parts of the BGP Hijack &amp; Route-Change Monitor.</span></p><p><span>The project includes automated unit tests, integration tests, offline replay testing, synthetic attack simulations, and performance benchmarking.</span></p><p><span>The objective is to verify that routing updates are processed correctly, suspicious behavior is detected, invalid or duplicate data is handled appropriately, and the dashboard operates as expected.</span></p><h2><span>2. Testing Objectives</span></h2><p><span>The testing process focuses on the following objectives:</span></p><ol start="1"><li><p><span>Verify configuration loading and validation.</span></p></li><li><p><span>Validate AS path normalization.</span></p></li><li><p><span>Test peer-based rate limiting.</span></p></li><li><p><span>Verify origin hijack detection.</span></p></li><li><p><span>Test sub-prefix hijack detection.</span></p></li><li><p><span>Verify unexpected upstream detection.</span></p></li><li><p><span>Test origin AS change detection.</span></p></li><li><p><span>Validate route flapping detection.</span></p></li><li><p><span>Verify RPKI route-origin validation.</span></p></li><li><p><span>Test RIPE RIS Live message handling.</span></p></li><li><p><span>Validate dashboard functionality.</span></p></li><li><p><span>Measure processing throughput and latency.</span></p></li></ol><h2><span>3. Testing Environment</span></h2>
+Component | Technology
+-- | --
+Programming Language | Python 3.11+
+Testing Framework | Python unittest
+Test Data | Synthetic BGP routing messages
+Data Format | JSON Lines
+Routing Source | RIPE RIS Live protocol
+Performance Testing | Built-in benchmark command
+CI/CD | GitHub Actions
+
+<p><span>Do not use invented performance figures. Results should be obtained from your own benchmark execution.</span></p><h2><span>12. Testing Limitations</span></h2><ul><li><p><span>Synthetic data does not represent actual Internet routing traffic.</span></p></li><li><p><span>Successful unit tests do not prove that every real-world hijack will be detected.</span></p></li><li><p><span>Fake WebSocket tests do not replace testing against the actual RIPE RIS Live service.</span></p></li><li><p><span>Performance depends on the computer, Python version, and dataset.</span></p></li><li><p><span>Detection effectiveness requires validation against known real-world routing incidents.</span></p></li></ul><h2><span>13. Summary</span></h2><p><span>The project uses automated tests, synthetic routing scenarios, end-to-end replay, and performance benchmarking to evaluate its functionality.</span></p><p><span>GitHub Actions further automates testing across Python versions.</span></p><p><span>Together, these methods help verify the reliability, functionality, and performance of the BGP monitoring platform.</span></p><!--EndFragment-->
+</body>
+</html>
